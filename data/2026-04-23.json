@@ -1,0 +1,154 @@
+{
+  "id": 1,
+  "date": "2026-04-23",
+  "plan": "Summary from journal",
+  "actualWork": "Daily activities logged",
+  "uncertainTask": "",
+  "log": "Converted from Work Journal 2026 - Q2(23rd April).csv",
+  "rows": [
+    {
+      "time": "7:00 AM",
+      "appointment": "",
+      "todo": "",
+      "actualWork": ""
+    },
+    {
+      "time": "7:30 AM",
+      "appointment": "",
+      "todo": "",
+      "actualWork": ""
+    },
+    {
+      "time": "8:00 AM",
+      "appointment": "",
+      "todo": "Planning",
+      "actualWork": ""
+    },
+    {
+      "time": "8:30 AM",
+      "appointment": "",
+      "todo": "Planning",
+      "actualWork": ""
+    },
+    {
+      "time": "9:00 AM",
+      "appointment": "",
+      "todo": "",
+      "actualWork": ""
+    },
+    {
+      "time": "9:30 AM",
+      "appointment": "",
+      "todo": "",
+      "actualWork": ""
+    },
+    {
+      "time": "10:00 AM",
+      "appointment": "GitLab Restructure",
+      "todo": "",
+      "actualWork": "GitLab Restructure"
+    },
+    {
+      "time": "10:30 AM",
+      "appointment": "GitLab Restructure",
+      "todo": "",
+      "actualWork": "GitLab Restructure"
+    },
+    {
+      "time": "11:00 AM",
+      "appointment": "GitLab Restructure",
+      "todo": "",
+      "actualWork": "GitLab Restructure"
+    },
+    {
+      "time": "11:30 AM",
+      "appointment": "Web All Hands",
+      "todo": "",
+      "actualWork": "Web All Hands"
+    },
+    {
+      "time": "12:00 PM",
+      "appointment": "Lunch",
+      "todo": "",
+      "actualWork": "Lunch"
+    },
+    {
+      "time": "12:30 PM",
+      "appointment": "Lunch",
+      "todo": "",
+      "actualWork": "Lunch"
+    },
+    {
+      "time": "1:00 PM",
+      "appointment": "",
+      "todo": "Create CR - For Gaelic and NSAA",
+      "actualWork": "Create CR - For Gaelic and NSAA"
+    },
+    {
+      "time": "1:30 PM",
+      "appointment": "",
+      "todo": "Create CR - For Gaelic and NSAA",
+      "actualWork": "Create CR - For Gaelic and NSAA"
+    },
+    {
+      "time": "2:00 PM",
+      "appointment": "",
+      "todo": "Local Setup - DB",
+      "actualWork": "Local Setup - DB"
+    },
+    {
+      "time": "2:30 PM",
+      "appointment": "",
+      "todo": "Local Setup - DB",
+      "actualWork": "Local Setup - DB"
+    },
+    {
+      "time": "3:00 PM",
+      "appointment": "Lunch - Little",
+      "todo": "",
+      "actualWork": "Lunch - Little"
+    },
+    {
+      "time": "3:30 PM",
+      "appointment": "",
+      "todo": "OTel Chapter 3",
+      "actualWork": "Local Setup - DB"
+    },
+    {
+      "time": "4:00 PM",
+      "appointment": "",
+      "todo": "",
+      "actualWork": "Local Setup - DB"
+    },
+    {
+      "time": "4:30 PM",
+      "appointment": "",
+      "todo": "",
+      "actualWork": ""
+    },
+    {
+      "time": "5:00 PM",
+      "appointment": "",
+      "todo": "",
+      "actualWork": ""
+    },
+    {
+      "time": "5:30 PM",
+      "appointment": "",
+      "todo": "",
+      "actualWork": ""
+    },
+    {
+      "time": "6:00 PM",
+      "appointment": "",
+      "todo": "",
+      "actualWork": ""
+    },
+    {
+      "time": "6:30 PM",
+      "appointment": "",
+      "todo": "",
+      "actualWork": ""
+    }
+  ]
+}
